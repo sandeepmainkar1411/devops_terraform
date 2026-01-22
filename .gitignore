@@ -1,25 +1,28 @@
 
 @'
 # Terraform
+.terraform/
 *.tfstate
 *.tfstate.*
-crash.log
-crash.*.log
-.terraform/
 .terraform.lock.hcl
 
-# Local overrides
+# Sensitive files
 *.tfvars
 *.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Overrides
 override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
 
-# OS/editor
+# OS/editor files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 '@ | Out-File -FilePath .gitignore -Encoding utf8 -NoNewline
-``
